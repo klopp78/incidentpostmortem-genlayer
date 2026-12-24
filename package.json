@@ -1,0 +1,12 @@
+{
+  "name": "incidentpostmortem-genlayer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify:live": "node scripts/verify-live.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "^2.0.0"
+  }
+}

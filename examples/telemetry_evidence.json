@@ -1,0 +1,7 @@
+{
+  "incident_id": "INC-2026-12-01",
+  "window_utc": ["2026-12-01T04:10:00Z", "2026-12-01T04:24:00Z"],
+  "peak_error_rate_pct": 12.4,
+  "http_503_count": 4821,
+  "affected_region": "us-east-1"
+}
