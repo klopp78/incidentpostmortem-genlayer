@@ -1,0 +1,39 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "rpcUrl": "https://studio.genlayer.com/api",
+  "contractAddress": "0x39298ea1052056820C1F320cf587c60282A4EC91",
+  "deployer": "0xcA162f48bd514FcaC365734c31dF379A5cf25c4b",
+  "version": "incidentpostmortem.v1",
+  "deployedAt": "2026-12-25T01:52:16.683Z",
+  "sampleIds": {
+    "rubricId": "ipr_b69ba4dd89f518a75ea2e784f2304bfaf5474945dbf43e2376c1ccdd4c781171",
+    "postmortemId": "ipp_49bb8d73c987be5fee581799f351aca6a60ae971514932e6aa8e968dc7ca1cf0",
+    "auditIds": [
+      "ipa_af765d19634831b343700c9960e43b042bc09cdaef0cd1a8f77ae95f1423a37f",
+      "ipa_ae17a9cfa0cc7fb5094927aee200a09d050639dc7ce61c3bef6f70967b40e762"
+    ],
+    "appealId": "ipx_fa54231f0f994822ba6ae92b0963a328d36134f5ab81dc8adb380651b6df3fd1",
+    "attestationId": "ipt_3ba83684c110ce2740ea26124dc8df28493bf45ea4fb837870c0ffcf38ed80f3"
+  },
+  "transactions": {
+    "deploy": "0x0a7e4eb0a89656296713f6831b3e8aa8a82b4e534a3f2cfcc5af15dab891365d",
+    "register_rubric": "0xd66018a6f7131b0c98b20e29344a7c189cffe13612e3c7107a4bb551626c86f2",
+    "submit_postmortem": "0x4c92d7ff469514c64768bd455bc682e66f9dc481b6f896575e335caeeec59fde",
+    "audit_postmortem_round_0": "0x65bdb45fa35c7fc677184bccb2af2fa617e109414e085b2952ab6897c73e5d41",
+    "appeal_audit": "0x258907fc63e50c13da2d4fb19fb8ee5100f58683c31c1b3524c16a40c611ecf8",
+    "audit_postmortem_round_1": "0xb8856773d81612f4e31476ddf8a951fcfad860fa92bba93c749fd6f31efe62ae",
+    "finalize_postmortem": "0xe8a1e3f415a18008f2271879fd132f58cc2c0874071ef9f4c3a284452230031d"
+  },
+  "finalAttestation": {
+    "attestation_hash": "3ba83684c110ce2740ea26124dc8df28493bf45ea4fb837870c0ffcf38ed80f3",
+    "final_audit_hash": "ae17a9cfa0cc7fb5094927aee200a09d050639dc7ce61c3bef6f70967b40e762",
+    "final_audit_id": "ipa_ae17a9cfa0cc7fb5094927aee200a09d050639dc7ce61c3bef6f70967b40e762",
+    "finalized_at": 1798163501,
+    "finalized_by": "0xca162f48bd514fcac365734c31df379a5cf25c4b",
+    "id": "ipt_3ba83684c110ce2740ea26124dc8df28493bf45ea4fb837870c0ffcf38ed80f3",
+    "passed": true,
+    "postmortem_id": "ipp_49bb8d73c987be5fee581799f351aca6a60ae971514932e6aa8e968dc7ca1cf0",
+    "rubric_id": "ipr_b69ba4dd89f518a75ea2e784f2304bfaf5474945dbf43e2376c1ccdd4c781171"
+  }
+}

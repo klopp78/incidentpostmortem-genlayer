@@ -21,3 +21,8 @@ python -m pytest tests -q
 npm install
 node scripts/verify-live.mjs
 ```
+
+## Live Deployment (Studionet `61999`)
+- **Contract Address**: `0x39298ea1052056820C1F320cf587c60282A4EC91`
+- **Explorer**: https://explorer-studio.genlayer.com/address/0x39298ea1052056820C1F320cf587c60282A4EC91
+- **On-Chain Lifecycle Proof**: [deployments/live-proof.json](deployments/live-proof.json) (`register_rubric` -> `submit_postmortem` -> `audit_postmortem` -> `appeal_audit` -> `audit_postmortem` -> `finalize_postmortem`)
